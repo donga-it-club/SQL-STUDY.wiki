@@ -4,8 +4,8 @@
 - [스터디 진행방식](https://endurable-waiter-538.notion.site/SQL-548c8acdf88b45c2b062b5ada29d4665)
 
 # 주차별 진행 사항
- - ## 1주차
-   - 발표자 : 김홍원
-   - 발표자료
+## 1주차
+- 발표자 : 김홍원
+- 발표자료
 
 
