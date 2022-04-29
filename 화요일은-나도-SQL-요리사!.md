@@ -11,7 +11,7 @@
 
 ### 2주차
 - 발표자 : 공정민
-    - [발표자료](https://bit.ly/3KuSRlF)
+    - [발표자료]()
 - 발표자 : 김홍원
     - [발표자료 1](https://khw742002.tistory.com/18?category=1006664)
     - [발표자료 2](https://khw742002.tistory.com/14?category=1006664)
@@ -19,7 +19,7 @@
     - [발표자료 4](https://khw742002.tistory.com/16?category=1006664)
     - [발표자료 5](https://khw742002.tistory.com/17?category=1006664)
     - [발표자료 6](https://khw742002.tistory.com/19?category=1006664)
-- 발표영상 : [발표영상](https://bit.ly/3Kte7bo)
+- 발표영상 : [발표영상](https://bit.ly/3LulkJJ)
 - 참가자 : 김홍원, 공정민, 신정은, 고근주, 도기범, 김가현, 문송이, 서소빈, 공아영, 주은진, 이소정, 이준호, 최승현, 박보민 
 
 
