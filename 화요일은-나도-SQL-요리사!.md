@@ -11,7 +11,7 @@
 
 ### 2주차
 - 발표자 : 공정민
-    - [발표자료]()
+    - [발표자료](https://bit.ly/3KuSRlF)
 - 발표자 : 김홍원
     - [발표자료 1](https://khw742002.tistory.com/18?category=1006664)
     - [발표자료 2](https://khw742002.tistory.com/14?category=1006664)
