@@ -29,5 +29,5 @@
 - 발표자 : 권미정
     - [발표자료 1](https://mjrecord.tistory.com/m/10)
     - [발표자료 2](https://mjrecord.tistory.com/m/11)
-- 발표영상 : [발표영상]()
+- 발표영상 : [발표영상](https://bit.ly/3OVLMxX)
 - 참가자 : 권미정, 박보민, 공정민, 김가현, 도기범, 문송이, 서소빈, 신정은, 공아영, 주은진, 최승현
