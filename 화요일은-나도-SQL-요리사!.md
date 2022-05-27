@@ -48,15 +48,16 @@
 - 참가자 : 문송이, 도기범, 최승현, 주은진, 권미정, 신정은, 공아영, 이가은
 
 ###6주차
--발표자 : 문송이 박보민
+- 발표자 : 문송이
     - [발표자료 1](https:/softpink.tistory.com/10)
     - [발표자료 2](https://softpink.tistory.com/7)
     - [발표자료 3](https://softpink.tistory.com/8)
     - [발표자료 4](https://softpink.tistory.com/9)
     - [발표자료 5](https://softpink.tistory.com/11)
     - [발표자료 6]()https://softpink.tistory.com/12
-(박보민) 7장
+- 발표자 : 박보민
     - [발표자료 1](https://bomin0316.tistory.com/20)
     - [발표자료 2](https://bomin0316.tistory.com/21)
     - [발표자료 3](https://bomin0316.tistory.com/22)
+- 발표영상 : [발표영상](https://bit.ly/3wWp2pr)
 참가자 : 서소빈, 도기범, 최승현, 주은진, 공아영, 문송이, 김가현, 이가은
