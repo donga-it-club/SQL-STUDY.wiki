@@ -61,3 +61,9 @@
     - [발표자료 3](https://bomin0316.tistory.com/22)
 - 발표영상 : [발표영상](https://bit.ly/3wWp2pr)
 참가자 : 서소빈, 도기범, 최승현, 주은진, 공아영, 문송이, 김가현, 이가은
+
+###7주차
+- 발표자 : 공아영
+  
+- 발표영상 : [발표영상](https://drive.google.com/file/d/1OPh2asIaXPyrC6q2fFXfNJCN-hqMuBMF/view?usp=sharing)
+참가자 : 문송이, 도기범, 최승현, 주은진, 공아영
