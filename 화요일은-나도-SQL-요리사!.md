@@ -54,7 +54,7 @@
     - [발표자료 3](https://softpink.tistory.com/8)
     - [발표자료 4](https://softpink.tistory.com/9)
     - [발표자료 5](https://softpink.tistory.com/11)
-    - [발표자료 6]()https://softpink.tistory.com/12
+    - [발표자료 6](https://softpink.tistory.com/12)
 - 발표자 : 박보민
     - [발표자료 1](https://bomin0316.tistory.com/20)
     - [발표자료 2](https://bomin0316.tistory.com/21)
